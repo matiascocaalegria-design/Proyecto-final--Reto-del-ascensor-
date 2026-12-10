@@ -2,7 +2,7 @@
 
 Proyecto final de **Programación I** (C++) · Docente: Ing. Ronald López
 
-Estudiante: **[Matias Coca]** · Carrera: **[Ingenieria en IA]** · Fecha: **[14/12/2026]**
+Estudiante: **Matias Coca** · Carrera: **Ingenieria en IA** · Fecha: **14/12/2026**
 
 Juego 2D con interfaz gráfica hecho en C++ con **Raylib**. El jugador maneja un ascensor en un edificio de 5 pisos y tiene 30 segundos para llevar a cada persona a su piso de destino.
 
