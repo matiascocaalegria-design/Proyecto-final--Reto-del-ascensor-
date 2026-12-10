@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar Reto del Ascensor",
+            "type": "shell",
+            "command": "C:/raylib/w64devkit/bin/g++.exe",
+            "args": [
+                "main.cpp",
+                "-o", "RetoDelAscensor.exe",
+                "-std=c++11", "-Wall",
+                "-IC:/raylib/raylib/src",
+                "-LC:/raylib/raylib/src",
+                "-lraylib", "-lopengl32", "-lgdi32", "-lwinmm"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Ejecutar Reto del Ascensor",
+            "type": "shell",
+            "command": "./RetoDelAscensor.exe",
+            "options": { "cwd": "${workspaceFolder}" },
+            "dependsOn": "Compilar Reto del Ascensor",
+            "problemMatcher": []
+        },
+        {
+            "label": "Compilar y ejecutar pruebas de consola",
+            "type": "shell",
+            "command": "C:/raylib/w64devkit/bin/g++.exe -std=c++11 -Wall -o p1.exe pruebas/prueba_vector_matriz.cpp; ./p1.exe; C:/raylib/w64devkit/bin/g++.exe -std=c++11 -Wall -o p2.exe pruebas/prueba_persona_edificio.cpp; ./p2.exe; C:/raylib/w64devkit/bin/g++.exe -std=c++11 -Wall -o p3.exe pruebas/prueba_ascensor.cpp; ./p3.exe; C:/raylib/w64devkit/bin/g++.exe -std=c++11 -Wall -o p4.exe pruebas/prueba_juego.cpp; ./p4.exe",
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
