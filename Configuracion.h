@@ -7,7 +7,7 @@
 #define CONFIGURACION_H
 
 const int PISOS = 5;                    // Pisos 0, 1, 2, 3, 4
-const int DURACION = 30;                // Duracion de la partida en segundos
+const int DURACION = 60;                // Duracion de la partida en segundos
 const int CAPACIDAD = 3;                // Personas que caben en el ascensor
 const int INTERVALO = 5;                // Segundos entre apariciones
 const int PERSONAS_POR_INTERVALO = 2;   // Personas nuevas en cada aparicion
