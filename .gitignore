@@ -1,0 +1,14 @@
+# Archivos que genera el compilador (no se suben: cada uno los crea al compilar)
+*.exe
+*.o
+*.obj
+*.out
+prueba1
+prueba2
+prueba3
+prueba4
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
