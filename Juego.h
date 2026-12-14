@@ -1,6 +1,5 @@
 // ============================================================
 // Juego.h
-// Clase NUEVA (no existe en el material del docente).
 // Coordina toda la partida: tiempo, aparicion de personas, ascensor,
 // puntaje y descuentos finales. NO dibuja nada: la interfaz (Raylib)
 // solo llamara a sus metodos publicos.
