@@ -1,6 +1,5 @@
 // ============================================================
 // Persona.h
-// Clase NUEVA (no existe en el material del docente).
 // Representa a una persona del juego: de que piso sale, a que piso va
 // y en que estado se encuentra.
 //
@@ -39,7 +38,7 @@ public:
         estado = 0;
     }
 
-    // NUEVO: getters (mismo estilo que getTamano/getFilas del docente)
+    // NUEVO: getters (mismo estilo que getTamano/getFilas de la clase)
     int getId() {
         return id;
     }
