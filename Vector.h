@@ -1,11 +1,10 @@
 // ============================================================
 // Vector.h
-// Clase Vector del Ing. Ronald Lopez (Texto pegado.txt, lineas 1202-1439).
 // En el juego guarda los IDs de las personas que van dentro del ascensor.
 //
-// ORIGINAL  = copiado tal cual del material del docente.
-// ADAPTADO  = metodo del docente con un cambio pequenio (se explica).
-// NUEVO     = metodo que no existe en el material, hecho con el mismo estilo.
+// ORIGINAL  = copiado tal cual del material de la clase.
+// ADAPTADO  = metodo de la clase con un cambio pequenio (se explica).
+// NUEVO     = metodo que no existe en el material de la clase, hecho con el mismo estilo.
 // ============================================================
 #ifndef VECTOR_H
 #define VECTOR_H
@@ -34,7 +33,7 @@ public:
         }
     }
 
-    // ADAPTADO: mostrar3() del docente.
+    // ADAPTADO: mostrar3() de la clase.
     // Cambio: si el vector esta vacio, el original imprimia "Vector: [ "
     // sin cerrar el corchete. Ahora imprime "Vector: [ ]".
     void mostrar3() {
@@ -92,7 +91,7 @@ public:
     }
 
     // NUEVO: Eliminar el elemento de una posicion.
-    // Es el desplazamiento inverso de agregarPos() del docente:
+    // Es el desplazamiento inverso de agregarPos() de la clase:
     // agregarPos mueve a la DERECHA para abrir un hueco,
     // eliminarPos mueve a la IZQUIERDA para tapar el hueco.
     // Despues, eliminarUltimo() reduce el tamano logico.
