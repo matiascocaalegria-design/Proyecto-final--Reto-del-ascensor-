@@ -1,13 +1,12 @@
 // ============================================================
 // Matriz.h
-// Clase Matriz del Ing. Ronald Lopez (Texto pegado.txt, lineas 1631-1749).
 // En el juego: cada FILA es un piso y guarda, en orden de llegada,
 // los IDs de las personas que esperan en ese piso.
 // La casilla vacia vale -1 (el 0 es un ID valido).
 //
 // ORIGINAL  = copiado tal cual del material del docente.
-// ADAPTADO  = metodo del docente con un cambio pequenio (se explica).
-// NUEVO     = metodo que no existe en el material, hecho con el mismo estilo.
+// ADAPTADO  = metodo de la clase con un cambio pequenio (se explica).
+// NUEVO     = metodo que no existe, hecho con el mismo estilo.
 // ============================================================
 #ifndef MATRIZ_H
 #define MATRIZ_H
@@ -32,7 +31,7 @@ public:
         columnas = 0;
     }
 
-    // ADAPTADO (CORREGIDO): mostrar2() del docente.
+    // ADAPTADO (CORREGIDO): mostrar2() de la clase 
     // El original declaraba f y c pero incrementaba i++ y j++,
     // por eso no compilaba. Se corrigio a f++ y c++.
     void mostrar2() {
@@ -60,7 +59,7 @@ public:
         return columnas;
     }
 
-    // ADAPTADO: obtener() del docente.
+    // ADAPTADO: obtener() de la clase.
     // Cambio: valida la posicion (como obtener() de Vector)
     // y devuelve -1 si la posicion no existe.
     int obtener(int fila, int columna) {
@@ -71,7 +70,7 @@ public:
         return -1;
     }
 
-    // ADAPTADO: cambiar() del docente.
+    // ADAPTADO: cambiar() de la clase.
     // Cambio: solo escribe si la posicion existe (como modificar() de Vector).
     void cambiar(int fila, int columna, int numero) {
         if (fila >= 0 && fila < filas && columna >= 0 && columna < columnas) {
