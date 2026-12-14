@@ -1,7 +1,7 @@
 // ============================================================
 // Configuracion.h
 // Constantes generales del juego Reto del Ascensor.
-// Origen: NUEVO (valores acordados en la Guia Maestra, seccion 6.1).
+// Origen: NUEVO.
 // ============================================================
 #ifndef CONFIGURACION_H
 #define CONFIGURACION_H
