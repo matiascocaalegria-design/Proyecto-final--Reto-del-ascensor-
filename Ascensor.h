@@ -1,6 +1,5 @@
 // ============================================================
 // Ascensor.h
-// Clase NUEVA (no existe en el material del docente).
 // Controla la cabina: en que piso esta, si se esta moviendo
 // y que personas lleva dentro (IDs guardados en un Vector).
 // ============================================================
