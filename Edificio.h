@@ -1,6 +1,5 @@
 // ============================================================
 // Edificio.h
-// Clase NUEVA (no existe en el material del docente).
 // Guarda a TODAS las personas de la partida y las filas de espera por piso.
 //
 //  - personas[]        : fuente unica de cada persona. El ID = posicion.
